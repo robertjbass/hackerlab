@@ -39,8 +39,8 @@ export const siteConfig: SiteConfig = {
       handle: 'bobdotjs',
     },
     linkedin: {
-      url: 'https://linkedin.com/in/bbass9490',
-      handle: 'bbass9490',
+      url: 'https://linkedin.com/in/robertjbass',
+      handle: 'robertjbass',
     },
   },
 } as const
